@@ -1,0 +1,14 @@
+Kaggle Titanic - 3 models (XGB + LGB + CAT)
+============================================================
+XGB : 0.887767
+LGB : 0.885522
+CAT : 0.888889
+
+Best threshold: 0.44
+Ensemble OOF accuracy: 0.893378
+Predicted survivors: 172 / 418 (41.15%)
+
+Weights:
+  xgb: 0.34
+  lgb: 0.33
+  cat: 0.33

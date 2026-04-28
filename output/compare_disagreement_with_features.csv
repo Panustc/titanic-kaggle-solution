@@ -1,0 +1,64 @@
+PassengerId,Name,Sex,Age,Pclass,Fare,Embarked,Cabin,Ticket,SibSp,Parch,n_survive_votes,n_total_models,all_agree,unanimous_label,v1_xgb_blend,v2_leakfree_blend,v3_blend,v3_rf,v3_vote,v4_avg4,v4_gridsearch_rf,orig_blend_4models,orig_gridsearch_rf
+893,"Wilkes, Mrs. James (Ellen Needs)",female,47.0,3,7.0,S,,363272,1,0,1,9,0,-1,0,0,0,0,0,0,0,0,1
+898,"Connolly, Miss. Kate",female,30.0,3,7.6292,Q,,330972,0,0,7,9,0,-1,1,1,1,0,1,0,1,1,1
+899,"Caldwell, Mr. Albert Francis",male,26.0,2,29.0,S,,248738,1,1,1,9,0,-1,1,0,0,0,0,0,0,0,0
+910,"Ilmakangas, Miss. Ida Livija",female,27.0,3,7.925,S,,STON/O2. 3101270,1,0,4,9,0,-1,1,0,1,0,1,0,1,0,0
+911,"Assaf Khalil, Mrs. Mariana (Miriam"")""",female,45.0,3,7.225,C,,2696,0,0,5,9,0,-1,0,0,1,0,0,1,1,1,1
+920,"Brady, Mr. John Bertram",male,41.0,1,30.5,S,A21,113054,0,0,1,9,0,-1,0,0,0,0,0,1,0,0,0
+925,"Johnston, Mrs. Andrew G (Elizabeth Lily"" Watson)""",female,,3,23.45,S,,W./C. 6607,1,2,5,9,0,-1,0,0,1,1,0,1,1,0,1
+926,"Mock, Mr. Philipp Edmund",male,30.0,1,57.75,C,C78,13236,1,0,4,9,0,-1,0,1,1,0,1,1,0,0,0
+928,"Roth, Miss. Sarah A",female,,3,8.05,S,,342712,0,0,5,9,0,-1,1,0,1,1,1,0,1,0,0
+929,"Cacic, Miss. Manda",female,21.0,3,8.6625,S,,315087,0,0,1,9,0,-1,0,0,0,0,0,0,1,0,0
+931,"Hee, Mr. Ling",male,,3,56.4958,S,,1601,0,0,2,9,0,-1,1,1,0,0,0,0,0,0,0
+933,"Franklin, Mr. Thomas Parham",male,,1,26.55,S,D34,113778,0,0,2,9,0,-1,1,0,0,0,0,0,0,1,0
+942,"Smith, Mr. Lucien Philip",male,24.0,1,60.0,S,C31,13695,1,0,1,9,0,-1,0,0,0,0,0,1,0,0,0
+960,"Tucker, Mr. Gilbert Milligan Jr",male,31.0,1,28.5375,C,C53,2543,0,0,3,9,0,-1,1,1,0,0,1,0,0,0,0
+964,"Nieminen, Miss. Manta Josefina",female,29.0,3,7.925,S,,3101297,0,0,5,9,0,-1,1,0,1,0,1,0,1,0,1
+965,"Ovies y Rodriguez, Mr. Servando",male,28.5,1,27.7208,C,D43,PC 17562,0,0,6,9,0,-1,1,1,1,1,1,0,0,1,0
+967,"Keeping, Mr. Edwin",male,32.5,1,211.5,C,C132,113503,0,0,1,9,0,-1,0,0,0,0,0,0,0,1,0
+972,"Boulos, Master. Akar",male,6.0,3,15.2458,C,,2678,1,1,8,9,0,-1,0,1,1,1,1,1,1,1,1
+979,"Badman, Miss. Emily Louisa",female,18.0,3,8.05,S,,A/4 31416,0,0,3,9,0,-1,1,0,1,0,0,0,1,0,0
+990,"Braf, Miss. Elin Ester Maria",female,20.0,3,7.8542,S,,347471,0,0,8,9,0,-1,1,1,1,0,1,1,1,1,1
+1017,"Cribb, Miss. Laura Alice",female,17.0,3,16.1,S,,371362,0,1,8,9,0,-1,1,0,1,1,1,1,1,1,1
+1023,"Gracie, Col. Archibald IV",male,53.0,1,28.5,C,C51,113780,0,0,2,9,0,-1,0,0,0,0,0,1,1,0,0
+1030,"Drapkin, Miss. Jennie",female,23.0,3,8.05,S,,SOTON/OQ 392083,0,0,1,9,0,-1,0,0,0,0,0,0,1,0,0
+1034,"Ryerson, Mr. Arthur Larned",male,61.0,1,262.375,C,B57 B59 B63 B66,PC 17608,1,3,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1036,"Lindeberg-Lind, Mr. Erik Gustaf (Mr Edward Lingrey"")""",male,42.0,1,26.55,S,,17475,0,0,1,9,0,-1,0,1,0,0,0,0,0,0,0
+1038,"Hilliard, Mr. Herbert Henry",male,,1,51.8625,S,E46,17463,0,0,1,9,0,-1,0,0,0,0,0,0,0,1,0
+1045,"Klasen, Mrs. (Hulda Kristina Eugenia Lofqvist)",female,36.0,3,12.1833,S,,350405,0,2,8,9,0,-1,1,1,1,0,1,1,1,1,1
+1046,"Asplund, Master. Filip Oscar",male,13.0,3,31.3875,S,,347077,4,2,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1049,"Lundin, Miss. Olga Elida",female,23.0,3,7.8542,S,,347469,0,0,8,9,0,-1,1,1,1,0,1,1,1,1,1
+1050,"Borebank, Mr. John James",male,42.0,1,26.55,S,D22,110489,0,0,2,9,0,-1,1,0,0,0,0,0,0,1,0
+1061,"Hellstrom, Miss. Hilda Maria",female,22.0,3,8.9625,S,,7548,0,0,1,9,0,-1,0,0,0,0,0,0,1,0,0
+1073,"Compton, Mr. Alexander Taylor Jr",male,37.0,1,83.1583,C,E52,PC 17756,1,1,5,9,0,-1,0,1,1,1,1,0,0,1,0
+1084,"van Billiard, Master. Walter John",male,11.5,3,14.5,S,,A/5. 851,1,1,8,9,0,-1,0,1,1,1,1,1,1,1,1
+1093,"Danbom, Master. Gilbert Sigvard Emanuel",male,0.33,3,14.4,S,,347080,0,2,8,9,0,-1,0,1,1,1,1,1,1,1,1
+1094,"Astor, Col. John Jacob",male,47.0,1,227.525,C,C62 C64,PC 17757,1,0,7,9,0,-1,1,0,1,1,1,1,1,0,1
+1098,"McGowan, Miss. Katherine",female,35.0,3,7.75,Q,,9232,0,0,6,9,0,-1,0,1,1,0,1,0,1,1,1
+1106,"Andersson, Miss. Ida Augusta Margareta",female,38.0,3,7.775,S,,347091,4,2,1,9,0,-1,0,0,0,0,0,0,1,0,0
+1109,"Wick, Mr. George Dennick",male,57.0,1,164.8667,S,,36928,1,1,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1122,"Sweet, Mr. George Frederick",male,14.0,2,65.0,S,,220845,0,0,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1134,"Spedden, Mr. Frederic Oakley",male,45.0,1,134.5,C,E34,16966,1,1,2,9,0,-1,1,0,0,0,0,0,0,1,0
+1136,"Johnston, Master. William Arthur Willie""""",male,,3,23.45,S,,W./C. 6607,1,2,8,9,0,-1,0,1,1,1,1,1,1,1,1
+1144,"Clark, Mr. Walter Miller",male,27.0,1,136.7792,C,C89,13508,1,0,5,9,0,-1,0,0,1,1,1,1,0,1,0
+1160,"Howard, Miss. May Elizabeth",female,,3,8.05,S,,A. 2. 39186,0,0,4,9,0,-1,1,0,1,0,1,0,1,0,0
+1172,"Oreskovic, Miss. Jelka",female,23.0,3,8.6625,S,,315085,0,0,1,9,0,-1,0,0,0,0,0,0,1,0,0
+1176,"Rosblom, Miss. Salli Helena",female,2.0,3,20.2125,S,,370129,1,1,8,9,0,-1,0,1,1,1,1,1,1,1,1
+1179,"Snyder, Mr. John Pillsbury",male,24.0,1,82.2667,S,B45,21228,1,0,2,9,0,-1,0,0,0,1,0,0,0,1,0
+1183,"Daly, Miss. Margaret Marcella Maggie""""",female,30.0,3,6.95,Q,,382650,0,0,5,9,0,-1,0,1,1,0,1,0,1,0,1
+1185,"Dodge, Dr. Washington",male,53.0,1,81.8583,S,A34,33638,1,1,6,9,0,-1,0,0,1,1,1,1,1,0,1
+1200,"Hays, Mr. Charles Melville",male,55.0,1,93.5,S,B69,12749,1,1,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1201,"Hansen, Mrs. Claus Peter (Jennie L Howard)",female,45.0,3,14.1083,S,,350026,1,0,1,9,0,-1,0,0,0,0,0,0,0,0,1
+1205,"Carr, Miss. Jeannie",female,37.0,3,7.75,Q,,368364,0,0,4,9,0,-1,0,0,1,0,1,0,1,0,1
+1208,"Spencer, Mr. William Augustus",male,57.0,1,146.5208,C,B78,PC 17569,1,0,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1215,"Rowe, Mr. Alfred G",male,33.0,1,26.55,S,,113790,0,0,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1223,"Dulles, Mr. William Crothers",male,39.0,1,29.7,C,A18,PC 17580,0,0,3,9,0,-1,1,1,0,0,0,1,0,0,0
+1239,"Whabee, Mrs. George Joseph (Shawneene Abi-Saab)",female,38.0,3,7.2292,C,,2688,0,0,8,9,0,-1,1,1,1,0,1,1,1,1,1
+1245,"Herman, Mr. Samuel",male,49.0,2,65.0,S,,220845,1,2,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1259,"Riihivouri, Miss. Susanna Juhantytar Sanni""""",female,22.0,3,39.6875,S,,3101295,0,0,7,9,0,-1,0,0,1,1,1,1,1,1,1
+1271,"Asplund, Master. Carl Edgar",male,5.0,3,31.3875,S,,347077,4,2,1,9,0,-1,1,0,0,0,0,0,0,0,0
+1282,"Payne, Mr. Vivian Ponsonby",male,23.0,1,93.5,S,B24,12749,0,0,3,9,0,-1,1,0,0,1,0,1,0,0,0
+1284,"Abbott, Master. Eugene Joseph",male,13.0,3,20.25,S,,C.A. 2673,0,2,8,9,0,-1,0,1,1,1,1,1,1,1,1
+1296,"Frauenthal, Mr. Isaac Gerald",male,43.0,1,27.7208,C,D40,17765,1,0,1,9,0,-1,0,0,0,0,0,0,0,1,0
+1297,"Nourney, Mr. Alfred (Baron von Drachstedt"")""",male,20.0,2,13.8625,C,D38,SC/PARIS 2166,0,0,3,9,0,-1,0,1,0,0,0,1,0,1,0
+1304,"Henriksson, Miss. Jenny Lovisa",female,28.0,3,7.775,S,,347086,0,0,6,9,0,-1,1,1,1,0,1,0,1,0,1

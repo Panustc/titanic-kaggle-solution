@@ -1,0 +1,64 @@
+PassengerId,Name,Sex,Age,Pclass,Fare,Cabin,Ticket,SibSp,Parch,Title,Surname,FamKey,fam_wcg_rate,fam_wcg_n,n_survive_votes,rule
+893,"Wilkes, Mrs. James (Ellen Needs)",female,47.0,3,7.0,,363272,1,0,Mrs,Wilkes,Wilkes_363272,,,1,female_class3 -> ?(看 Fare/家庭)
+898,"Connolly, Miss. Kate",female,30.0,3,7.6292,,330972,0,0,Miss,Connolly,Connolly_330972,,,7,female_class3 -> ?(看 Fare/家庭)
+899,"Caldwell, Mr. Albert Francis",male,26.0,2,29.0,,248738,1,1,Mr,Caldwell,Caldwell_248738,1.0,2.0,1,male_class23 -> 0
+910,"Ilmakangas, Miss. Ida Livija",female,27.0,3,7.925,,STON/O2. 3101270,1,0,Miss,Ilmakangas,Ilmakangas_STON/O2. 3101270,,,4,female_class3 -> ?(看 Fare/家庭)
+911,"Assaf Khalil, Mrs. Mariana (Miriam"")""",female,45.0,3,7.225,,2696,0,0,Mrs,Assaf Khalil,Assaf Khalil_2696,,,5,female_class3 -> ?(看 Fare/家庭)
+920,"Brady, Mr. John Bertram",male,41.0,1,30.5,A21,113054,0,0,Mr,Brady,Brady_113054,,,1,male_class1 -> ?
+925,"Johnston, Mrs. Andrew G (Elizabeth Lily"" Watson)""",female,,3,23.45,,W./C. 6607,1,2,Mrs,Johnston,Johnston_W./C. 6607,0.0,1.0,5,WCG_family_all_died -> 0
+926,"Mock, Mr. Philipp Edmund",male,30.0,1,57.75,C78,13236,1,0,Mr,Mock,Mock_13236,,,4,male_class1 -> ?
+928,"Roth, Miss. Sarah A",female,,3,8.05,,342712,0,0,Miss,Roth,Roth_342712,,,5,female_class3 -> ?(看 Fare/家庭)
+929,"Cacic, Miss. Manda",female,21.0,3,8.6625,,315087,0,0,Miss,Cacic,Cacic_315087,,,1,female_class3 -> ?(看 Fare/家庭)
+931,"Hee, Mr. Ling",male,,3,56.4958,,1601,0,0,Mr,Hee,Hee_1601,,,2,male_class23 -> 0
+933,"Franklin, Mr. Thomas Parham",male,,1,26.55,D34,113778,0,0,Mr,Franklin,Franklin_113778,,,2,male_class1 -> ?
+942,"Smith, Mr. Lucien Philip",male,24.0,1,60.0,C31,13695,1,0,Mr,Smith,Smith_13695,,,1,male_class1 -> ?
+960,"Tucker, Mr. Gilbert Milligan Jr",male,31.0,1,28.5375,C53,2543,0,0,Mr,Tucker,Tucker_2543,,,3,male_class1 -> ?
+964,"Nieminen, Miss. Manta Josefina",female,29.0,3,7.925,,3101297,0,0,Miss,Nieminen,Nieminen_3101297,,,5,female_class3 -> ?(看 Fare/家庭)
+965,"Ovies y Rodriguez, Mr. Servando",male,28.5,1,27.7208,D43,PC 17562,0,0,Mr,Ovies y Rodriguez,Ovies y Rodriguez_PC 17562,,,6,male_class1 -> ?
+967,"Keeping, Mr. Edwin",male,32.5,1,211.5,C132,113503,0,0,Mr,Keeping,Keeping_113503,,,1,male_class1 -> ?
+972,"Boulos, Master. Akar",male,6.0,3,15.2458,,2678,1,1,Master,Boulos,Boulos_2678,0.0,2.0,8,WCG_family_all_died -> 0
+979,"Badman, Miss. Emily Louisa",female,18.0,3,8.05,,A/4 31416,0,0,Miss,Badman,Badman_A/4 31416,,,3,female_class3 -> ?(看 Fare/家庭)
+990,"Braf, Miss. Elin Ester Maria",female,20.0,3,7.8542,,347471,0,0,Miss,Braf,Braf_347471,,,8,female_class3 -> ?(看 Fare/家庭)
+1017,"Cribb, Miss. Laura Alice",female,17.0,3,16.1,,371362,0,1,Miss,Cribb,Cribb_371362,,,8,female_class3 -> ?(看 Fare/家庭)
+1023,"Gracie, Col. Archibald IV",male,53.0,1,28.5,C51,113780,0,0,Col,Gracie,Gracie_113780,,,2,male_class1 -> ?
+1030,"Drapkin, Miss. Jennie",female,23.0,3,8.05,,SOTON/OQ 392083,0,0,Miss,Drapkin,Drapkin_SOTON/OQ 392083,,,1,female_class3 -> ?(看 Fare/家庭)
+1034,"Ryerson, Mr. Arthur Larned",male,61.0,1,262.375,B57 B59 B63 B66,PC 17608,1,3,Mr,Ryerson,Ryerson_PC 17608,1.0,2.0,1,male_class1 -> ?
+1036,"Lindeberg-Lind, Mr. Erik Gustaf (Mr Edward Lingrey"")""",male,42.0,1,26.55,,17475,0,0,Mr,Lindeberg-Lind,Lindeberg-Lind_17475,,,1,male_class1 -> ?
+1038,"Hilliard, Mr. Herbert Henry",male,,1,51.8625,E46,17463,0,0,Mr,Hilliard,Hilliard_17463,,,1,male_class1 -> ?
+1045,"Klasen, Mrs. (Hulda Kristina Eugenia Lofqvist)",female,36.0,3,12.1833,,350405,0,2,Mrs,Klasen,Klasen_350405,,,8,female_class3 -> ?(看 Fare/家庭)
+1046,"Asplund, Master. Filip Oscar",male,13.0,3,31.3875,,347077,4,2,Master,Asplund,Asplund_347077,0.75,4.0,1,WCG_family_mixed(0.75) -> ?
+1049,"Lundin, Miss. Olga Elida",female,23.0,3,7.8542,,347469,0,0,Miss,Lundin,Lundin_347469,,,8,female_class3 -> ?(看 Fare/家庭)
+1050,"Borebank, Mr. John James",male,42.0,1,26.55,D22,110489,0,0,Mr,Borebank,Borebank_110489,,,2,male_class1 -> ?
+1061,"Hellstrom, Miss. Hilda Maria",female,22.0,3,8.9625,,7548,0,0,Miss,Hellstrom,Hellstrom_7548,,,1,female_class3 -> ?(看 Fare/家庭)
+1073,"Compton, Mr. Alexander Taylor Jr",male,37.0,1,83.1583,E52,PC 17756,1,1,Mr,Compton,Compton_PC 17756,1.0,1.0,5,male_class1 -> ?
+1084,"van Billiard, Master. Walter John",male,11.5,3,14.5,,A/5. 851,1,1,Master,van Billiard,van Billiard_A/5. 851,,,8,Master(boy) -> 1
+1093,"Danbom, Master. Gilbert Sigvard Emanuel",male,0.33,3,14.4,,347080,0,2,Master,Danbom,Danbom_347080,0.0,1.0,8,WCG_family_all_died -> 0
+1094,"Astor, Col. John Jacob",male,47.0,1,227.525,C62 C64,PC 17757,1,0,Col,Astor,Astor_PC 17757,1.0,1.0,7,male_class1 -> ?
+1098,"McGowan, Miss. Katherine",female,35.0,3,7.75,,9232,0,0,Miss,McGowan,McGowan_9232,,,6,female_class3 -> ?(看 Fare/家庭)
+1106,"Andersson, Miss. Ida Augusta Margareta",female,38.0,3,7.775,,347091,4,2,Miss,Andersson,Andersson_347091,,,1,female_class3 -> ?(看 Fare/家庭)
+1109,"Wick, Mr. George Dennick",male,57.0,1,164.8667,,36928,1,1,Mr,Wick,Wick_36928,1.0,2.0,1,male_class1 -> ?
+1122,"Sweet, Mr. George Frederick",male,14.0,2,65.0,,220845,0,0,Mr,Sweet,Sweet_220845,,,1,male_class23 -> 0
+1134,"Spedden, Mr. Frederic Oakley",male,45.0,1,134.5,E34,16966,1,1,Mr,Spedden,Spedden_16966,1.0,1.0,2,male_class1 -> ?
+1136,"Johnston, Master. William Arthur Willie""""",male,,3,23.45,,W./C. 6607,1,2,Master,Johnston,Johnston_W./C. 6607,0.0,1.0,8,WCG_family_all_died -> 0
+1144,"Clark, Mr. Walter Miller",male,27.0,1,136.7792,C89,13508,1,0,Mr,Clark,Clark_13508,,,5,male_class1 -> ?
+1160,"Howard, Miss. May Elizabeth",female,,3,8.05,,A. 2. 39186,0,0,Miss,Howard,Howard_A. 2. 39186,,,4,female_class3 -> ?(看 Fare/家庭)
+1172,"Oreskovic, Miss. Jelka",female,23.0,3,8.6625,,315085,0,0,Miss,Oreskovic,Oreskovic_315085,,,1,female_class3 -> ?(看 Fare/家庭)
+1176,"Rosblom, Miss. Salli Helena",female,2.0,3,20.2125,,370129,1,1,Miss,Rosblom,Rosblom_370129,0.0,1.0,8,WCG_family_all_died -> 0
+1179,"Snyder, Mr. John Pillsbury",male,24.0,1,82.2667,B45,21228,1,0,Mr,Snyder,Snyder_21228,,,2,male_class1 -> ?
+1183,"Daly, Miss. Margaret Marcella Maggie""""",female,30.0,3,6.95,,382650,0,0,Miss,Daly,Daly_382650,,,5,female_class3 -> ?(看 Fare/家庭)
+1185,"Dodge, Dr. Washington",male,53.0,1,81.8583,A34,33638,1,1,Dr,Dodge,Dodge_33638,1.0,1.0,6,male_class1 -> ?
+1200,"Hays, Mr. Charles Melville",male,55.0,1,93.5,B69,12749,1,1,Mr,Hays,Hays_12749,1.0,1.0,1,male_class1 -> ?
+1201,"Hansen, Mrs. Claus Peter (Jennie L Howard)",female,45.0,3,14.1083,,350026,1,0,Mrs,Hansen,Hansen_350026,,,1,female_class3 -> ?(看 Fare/家庭)
+1205,"Carr, Miss. Jeannie",female,37.0,3,7.75,,368364,0,0,Miss,Carr,Carr_368364,,,4,female_class3 -> ?(看 Fare/家庭)
+1208,"Spencer, Mr. William Augustus",male,57.0,1,146.5208,B78,PC 17569,1,0,Mr,Spencer,Spencer_PC 17569,1.0,1.0,1,male_class1 -> ?
+1215,"Rowe, Mr. Alfred G",male,33.0,1,26.55,,113790,0,0,Mr,Rowe,Rowe_113790,,,1,male_class1 -> ?
+1223,"Dulles, Mr. William Crothers",male,39.0,1,29.7,A18,PC 17580,0,0,Mr,Dulles,Dulles_PC 17580,,,3,male_class1 -> ?
+1239,"Whabee, Mrs. George Joseph (Shawneene Abi-Saab)",female,38.0,3,7.2292,,2688,0,0,Mrs,Whabee,Whabee_2688,,,8,female_class3 -> ?(看 Fare/家庭)
+1245,"Herman, Mr. Samuel",male,49.0,2,65.0,,220845,1,2,Mr,Herman,Herman_220845,1.0,2.0,1,male_class23 -> 0
+1259,"Riihivouri, Miss. Susanna Juhantytar Sanni""""",female,22.0,3,39.6875,,3101295,0,0,Miss,Riihivouri,Riihivouri_3101295,,,7,female_class3 -> ?(看 Fare/家庭)
+1271,"Asplund, Master. Carl Edgar",male,5.0,3,31.3875,,347077,4,2,Master,Asplund,Asplund_347077,0.75,4.0,1,WCG_family_mixed(0.75) -> ?
+1282,"Payne, Mr. Vivian Ponsonby",male,23.0,1,93.5,B24,12749,0,0,Mr,Payne,Payne_12749,,,3,male_class1 -> ?
+1284,"Abbott, Master. Eugene Joseph",male,13.0,3,20.25,,C.A. 2673,0,2,Master,Abbott,Abbott_C.A. 2673,1.0,1.0,8,WCG_family_all_lived -> 1
+1296,"Frauenthal, Mr. Isaac Gerald",male,43.0,1,27.7208,D40,17765,1,0,Mr,Frauenthal,Frauenthal_17765,,,1,male_class1 -> ?
+1297,"Nourney, Mr. Alfred (Baron von Drachstedt"")""",male,20.0,2,13.8625,D38,SC/PARIS 2166,0,0,Mr,Nourney,Nourney_SC/PARIS 2166,,,3,male_class23 -> 0
+1304,"Henriksson, Miss. Jenny Lovisa",female,28.0,3,7.775,,347086,0,0,Miss,Henriksson,Henriksson_347086,,,6,female_class3 -> ?(看 Fare/家庭)
